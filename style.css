@@ -1,0 +1,128 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #f4f4f4;
+    padding: 20px;
+}
+
+
+
+.hidden {
+    display: none;
+}
+
+
+
+section {
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    margin: 20px auto;
+    background: #030303;
+    max-width: 500px;
+    color: #ccc;
+}
+
+
+
+input, button {
+    background: #000;
+    color: white;
+    border: 2px solid #1e90ff;
+    padding: 10px 18px;
+    border-radius: 8px;
+    margin-top: 15px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:disabled {
+    background: #333;
+    color: #aaa;
+    border-color: #555;
+    cursor: not-allowed;
+}
+
+button:hover {
+    background: #5aa4e0;
+}
+
+button.active {
+    background: #1e90ff;
+    color: #fff;
+}
+
+
+
+
+#categoryList {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.category-btn {
+    background: #000;
+    color: #fff;
+    border: 2px solid #1e90ff;
+}
+
+
+
+.category-btn.active {
+    background: #1e90ff;
+    color: #000;
+}
+
+#options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+#options button {
+    width: 100%;
+}
+
+
+
+
+.correct {
+    background: #19ec19 !important;
+    color: black;
+}
+
+
+
+
+
+.wrong {
+    background: #e60202 !important;
+    color: white;
+}
+
+#questionText {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+#questionIndex {
+    font-weight: bold;
+    color: #1e90ff;
+}
+
+
+
+
+#screen-gameplay {
+    font-weight: bold;
+}
+
+
+
+#answerResult {
+    margin-top: 10px;
+    font-weight: bold;
+}

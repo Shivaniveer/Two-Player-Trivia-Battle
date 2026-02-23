@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Two-Player Trivia Battle Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+
+<section id="screen-start">
+    <h2>Enter Player Names</h2>
+    <input type="text" id="player1" placeholder="Player 1 Name">
+    <input type="text" id="player2" placeholder="Player 2 Name">
+    <button id="startGameBtn">Start Game</button>
+</section>
+
+
+
+
+<section id="screen-category" class="hidden">
+    <h2>Round <span id="roundNumber"></span></h2>
+    <div id="categoryList"></div>
+    <button id="startRoundBtn" disabled>Start Round</button>
+</section>
+
+
+
+
+<section id="screen-gameplay" class="hidden">
+    <h3>Round <span id="gameRound"></span> : <span id="gameCategory"></span></h3>
+    <p>Difficulty: <span id="gameDifficulty"></span></p>
+    <p>Turn: <span id="currentPlayer"></span></p>
+
+    <p>Score -<span id="player1Name"></span>: <span id="player1Score">0</span> |
+        <span id="player2Name"></span>: <span id="player2Score">0</span>
+    </p>
+
+    <p id="questionIndex"></p>
+    <p id="questionText"></p>
+    <p id="answerResult"></p>
+
+    <div id="options"></div>
+    <button id="nextBtn" disabled>Next</button>
+</section>
+
+
+
+
+<section id="screen-summary" class="hidden">
+    <h2>Round Summary</h2>
+    <p><span id="finalScore1"></span>: <span id="finalScoreValue1">0</span></p>
+    <p><span id="finalScore2"></span>: <span id="finalScoreValue2">0</span></p>
+    <button id="nextRoundBtn">Next Round</button>
+    <button id="endGameBtn">End Game</button>
+</section>
+
+
+
+
+<section id="screen-final" class="hidden">
+    <h2>Final Result</h2>
+    <p><span id="finalPlayer1"></span>: <span id="finalScoreResult1"></span></p>
+    <p><span id="finalPlayer2"></span>: <span id="finalScoreResult2"></span></p>
+    <h3 id="winnerText"></h3>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
